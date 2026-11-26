@@ -225,7 +225,7 @@ const Landing = () => {
                 </span>
 
                 <span className="landing-word">
-                  progress.
+                  progress!!
                 </span>
 
               </div>
