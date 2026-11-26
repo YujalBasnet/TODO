@@ -186,7 +186,7 @@ const Landing = () => {
               </span>
 
               <span className="landing-word">
-                day.
+                day!.
               </span>
             </p>
 
